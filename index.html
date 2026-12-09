@@ -410,7 +410,7 @@ svg { display: block; flex-shrink: 0; }
 }
 .rules-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
 }
 @media (max-width: 760px) {
@@ -526,7 +526,7 @@ footer {
       </div>
 
       <section class="rules-box">
-        <h3>Pontos obrigatórios em todo despacho</h3>
+        <h3>Pontos obrigatórios da bancada</h3>
         <div class="rules-grid">
           <div class="rule-item">
             <strong>1. Observação técnica completa</strong>
@@ -539,6 +539,10 @@ footer {
           <div class="rule-item">
             <strong>3. Cobrar recebimento na loja</strong>
             <p>Ao entregar o aparelho no balcão da loja, cobre o vendedor para confirmar Receber Pronto ou Receber Sem Reparo no app.</p>
+          </div>
+          <div class="rule-item">
+            <strong>4. Blindagens e peças pequenas</strong>
+            <p>Não prometa conseguir blindagem ou peça pequena: comunique logo que não fazemos, mostre qual é a peça para o cliente procurar por conta própria e encerre o reparo — principalmente na demanda do verão.</p>
           </div>
         </div>
       </section>
@@ -616,12 +620,13 @@ const AULAS = [
   {
     id: '07', file: '07-Regras-de-ouro-da-bancada.mp4',
     titulo: 'Regras de ouro da bancada',
-    sub: 'Resumo dos 5 pontos essenciais do técnico Vibe',
+    sub: 'Resumo dos 6 pontos essenciais do técnico Vibe',
     destaque: true,
     pontos: [
       'Sempre despachar com observação técnica detalhada informando se teve sucesso ou não.',
       'Conferir se falta bandeja de chip ou se há algum dano no aparelho e registrar no despacho.',
-      'Cobrar o vendedor no balcão da loja para dar recebimento de Pronto ou Sem Reparo na entrega.'
+      'Cobrar o vendedor no balcão da loja para dar recebimento de Pronto ou Sem Reparo na entrega.',
+      'Blindagem ou peça pequena: comunicar logo que não fazemos, mostrar ao cliente qual é a peça para ele mesmo procurar e encerrar o reparo (especialmente na alta demanda do verão).'
     ]
   }
 ];
